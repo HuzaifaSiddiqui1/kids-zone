@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lemon', serif;
+}
+.body{
+    background-image: url(images/bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+}.nav{
+  background-image: url(images/navbar.png);
+   
+   
+ }
+ 
+   .navtext{
+     color: #6A2C70;
+   }
+   .navtext:hover{
+     color: #F08A5D;
+     text-decoration: underline;
+   }
+   .mybtn{
+    color:#F08A5D;
+    background-color: #6A2C70;
+   
+  }
+  .mybtn:hover{
+    transform: scale(1.04);
+    color: #6A2C70;
+    border: 1px solid ;
+    background-color:#F08A5D;
+  } .dropdown:hover .dropdown-content {
+    display: block;
+  } */
+
+  
+  li {
+    float: left;
+  }
+  
+  li a, .dropbtn {
+    display: inline-block;
+    color:#6A2C70 ;
+    text-align: center;
+    padding: 8px 17px;
+    text-decoration: none;
+  }
+
+  
+  li.dropdown {
+    display: inline-block;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+   
+    background-color: #B83B5E;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    box-shadow: 10px 10px #33333317;
+  }
+  
+  .dropdown-content a {
+    color: #F9ED69;
+    
+    text-decoration: none;
+    display: block;
+    text-align: left;
+  }
+  
+  .dropdown-content a:hover {
+    background-image: url(images/navbar.png);
+    color: #B83B5E;
+    background-position: center;
+  transform: scale(1.05);}
+  
+  .dropdown:hover .dropdown-content { display: block;
+  }
+
+.alpha{
+  font-size: 70px;
+}
+.container li{
+  font-size: 40px;
+  font-family: 'Noto Sans Indic Siyaq Numbers',"Urdu Nastaliq Unicode" ;
+}
+.border1{
+  border: 3px solid rgb(236, 236, 5);
+}
+.textcolor{
+  margin-top: 50px;
+  color:#B83B5E;
+}
+.round{
+  font-weight: bolder;
+  font-size: 30px;
+  padding: 10px;
+  height: 80px;
+  width: 80px;
+  border: #542158;
+  border-radius: 25px;
+ background-color:#6A2C70 ;
+  color:#F08A5D ;
+  box-shadow: 5px 5px #3333333a  ;
+}
+.round:hover{
+  font-weight: bolder;
+  transform: scale(1.05);
+  color:#6A2C70;
+  background-color: #F08A5D;
+}
+
+.margin{
+  margin-left: 130px;
+}
+.f1{
+  color:#542158 ;
+  text-decoration: none;
+}
+.f1:hover{
+  text-decoration: underline;
+   color:#F08A5D ;
+ }
+.head{
+  color:#B83B5E
+}
+.margin1{
+  margin-left: 220px;
+}
+.ms-{
+  margin-left: 40px;
+}
+.container2{
+  margin-top: 100px;
+ background-image: url(images/footer.png);
+}
+.section{
+  margin-top: 100px;
+    background-image:url(images/download\ \(3\).jpg);
+    
+}

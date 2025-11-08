@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Number</title>
+
+<!-- favicon -->
+<link rel="icon" href="images/favicon.png">
+
+<!-- css -->
+<link rel="stylesheet" href="numbers.css">
+<!-- font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  
+<!-- nav bar start-->
+<nav class="navbar navbar-expand-lg nav">
+    <div class="container-fluid">
+     <img src="images/logo.png" alt="">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active ms-lg-5 navtext" aria-current="page" href="main.html"><i class="fas fa-home me-2"></i>Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active ms-lg-5 navtext" href="#"> <i class="fas fa-eject me-2"></i>About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active ms-lg-5 navtext" href="#"> <i class="fas fa-pen me-2"></i>Quiz</a>
+          </li>
+        
+          <li class="dropdown">
+            <a href="#" class="dropbtn navtext ms-lg-4"><i class="fas fa-book me-2"></i>Subjects</a>
+            <div class="dropdown-content">
+         
+             <a href="english.html"  >English</a>
+             <a href="urdu.html"  >Urdu</a>
+             <a href="math.html"  >Maths</a>
+             <a href="nursery-rhymes.html"  >Nursey rhymes</a>
+             <a href="general_knowledge.html" >General Knowledge</a>
+            </div>
+          </li>
+        </ul>
+          <a href="register.html"><button class="btn ms-lg-5 btn-sm mybtn" type="button">Sign up</button></a>
+          <a href="loginN.html"><button class="btn ms-lg-2 btn-sm  mybtn" type="button">Login</button></a>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<!-- nav bar end-->
+<!-- content start -->
+<h1 class="mt-5 mb-3 text-center h1">Learn the Numbers in words with their spellings</h1>
+<h6 class="h6 mt-4 mb-0 h6"><i class="fas fa-asterisk fa-xs"></i> Click the numbers to hear them</h6>
+<div class="container text-center">
+    <div class="row">
+        <div class="col-3">
+            <ol class="list-unstyled text-center">
+
+              <li>
+                <audio id="0">
+                    <source src="sounds/math/en_num_0.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                  </audio>
+              <button onclick="playAudio0()" class="mybttn"><span class="alpha">0</span> <span class="ms-5 words text-center">ZERO</span></button><br>
+            </li>
+                <li>
+                    <audio id="4">
+                        <source src="sounds/math/en_num_04.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                  <button onclick="playAudio4()" class="mybttn"><span class="alpha">4</span> <span class="ms-5 words text-center">FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="8">
+                        <source src="sounds/math/en_num_08.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio8()" class="mybttn"><span class="alpha">8</span> <span class="ms-5 words">EIGHT</span></button><br>
+                </li>
+                <li>
+                    <audio id="12">
+                        <source src="sounds/math/en_num_12.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio12()" class="mybttn"><span class="alpha">12</span> <span class="ms-5 words">TWELVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="16">
+                        <source src="sounds/math/en_num_16.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio16()" class="mybttn"><span class="alpha">16</span> <span class="ms-5 words">SIXTEEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="20">
+                        <source src="sounds/math/en_num_20.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio20()" class="mybttn"><span class="alpha">20</span> <span class="ms-5 words">TWENTY</span></button><br>
+                </li>
+                <li>
+                    <audio id="24">
+                        <source src="sounds/math/en_num_24.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio24()" class="mybttn"><span class="alpha">24</span> <span class="ms-5 words">TWENTY FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="28">
+                        <source src="sounds/math/en_num_28.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                  <button onclick="playAudio28()" class="mybttn"><span class="alpha">28</span> <span class="ms-5 words">TWENTY EIGHT</span></button><br>
+                </li>
+                <li>
+                    <audio id="32">
+                        <source src="sounds/math/en_num_32.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio32()" class="mybttn"><span class="alpha">32</span> <span class="ms-5 words">THIRTY TWO</span></button><br>
+                </li>
+                <li>
+                    <audio id="36">
+                        <source src="sounds/math/en_num_36.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio36()" class="mybttn"><span class="alpha">36</span> <span class="ms-5 words">THIRTY SIX</span></button><br>
+                </li>
+
+                <li>
+                    <audio id="40">
+                        <source src="sounds/math/en_num_40.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio40()" class="mybttn"><span class="alpha">40</span> <span class="ms-5 words">FORTY</span></button><br>
+                </li>
+                <li>
+                    <audio id="44">
+                        <source src="sounds/math/en_num_44.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio44()" class="mybttn"><span class="alpha">44</span> <span class="ms-5 words">FORTY FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="48">
+                        <source src="sounds/math/en_num_48.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio48()" class="mybttn"><span class="alpha">48</span> <span class="ms-5 words">FORTY EIGHT</span></button><br>
+                </li>
+                <li>
+                    <audio id="52">
+                        <source src="sounds/math/en_num_52.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                  <button onclick="playAudio52()" class="mybttn"><span class="alpha">52</span> <span class="ms-5 words">FIFTY TWO</span></button><br>
+                </li>
+                <li>
+                    <audio id="56">
+                        <source src="sounds/math/en_num_56.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio56()" class="mybttn"><span class="alpha">56</span> <span class="ms-5 words">FIFTY SIX</span></button><br>
+                </li>
+                <li>
+                    <audio id="60">
+                        <source src="sounds/math/en_num_60.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio60()" class="mybttn"><span class="alpha">60</span> <span class="ms-5 words">SIXTY</span></button><br>
+                </li>
+                <li>
+                    <audio id="64">
+                        <source src="sounds/math/en_num_64.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio64()" class="mybttn"><span class="alpha">64</span> <span class="ms-5 words">SIXTY FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="68">
+                        <source src="sounds/math/en_num_68.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio68()" class="mybttn"><span class="alpha">68</span> <span class="ms-5 words">SIXTY EIGHT</span></button><br>
+                </li>
+                <li>
+                    <audio id="72">
+                        <source src="sounds/math/en_num_72.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio72()" class="mybttn"><span class="alpha">72</span> <span class="ms-5 words">SEVENTY TWO</span></button><br>
+                </li>
+                <li>
+                    <audio id="76">
+                        <source src="sounds/math/en_num_76.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio76()" class="mybttn"><span class="alpha">76</span> <span class="ms-5 words">SEVENTY SIX</span></button><br>
+                </li>
+
+                <li>
+                    <audio id="80">
+                        <source src="sounds/math/en_num_80.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio80()" class="mybttn"><span class="alpha">80</span> <span class="ms-5 words">EIGHTY</span></button><br>
+                </li>
+                <li>
+                    <audio id="84">
+                        <source src="sounds/math/en_num_84.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                  <button onclick="playAudio84()" class="mybttn"><span class="alpha">84</span> <span class="ms-5 words">EIGHTY FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="88">
+                        <source src="sounds/math/en_num_88.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio88()" class="mybttn"><span class="alpha">88</span> <span class="ms-5 words">EIGHTY EIGHT</span></button><br>
+                </li>
+                <li>
+                    <audio id="92">
+                        <source src="sounds/math/en_num_92.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio92()" class="mybttn"><span class="alpha">92</span> <span class="ms-5 words">NINETY TWO</span></button><br>
+                </li>
+                <li>
+                    <audio id="96">
+                        <source src="sounds/math/en_num_96.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio96()" class="mybttn"><span class="alpha">96</span> <span class="ms-5 words">NINETY SIX</span></button><br>
+                </li>
+            </ol>
+        </div>
+        <div class="col-3">
+            <ol class="list-unstyled">
+
+                <li>
+                    <audio id="1">
+                        <source src="sounds/math/en_num_01.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio1()"class="mybttn" ><span class="alpha">1</span> <span class="ms-5 words">ONE</span></button>
+                </li>
+                <br>
+                <li>
+                    <audio id="5">
+                        <source src="sounds/math/en_num_05.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio5()" class="mybttn"><span class="alpha">5</span> <span class="ms-5 words">FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="9">
+                        <source src="sounds/math/en_num_09.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio9()" class="mybttn"><span class="alpha">9</span> <span class="ms-5 words">NINE</span></button><br>
+                </li>
+                <li>
+                    <audio id="13">
+                        <source src="sounds/math/en_num_13.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio13()"class="mybttn" ><span class="alpha">13</span> <span class="ms-5 words">THIRTEEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="17">
+                        <source src="sounds/math/en_num_17.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio17()"class="mybttn" ><span class="alpha">17</span> <span class="ms-5 words">SEVENTEEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="21">
+                        <source src="sounds/math/en_num_21.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio21()" class="mybttn"><span class="alpha">21</span> <span class="ms-5 words">TWENTY ONE</span></button><br>
+                </li>
+                <li>
+                    <audio id="25">
+                        <source src="sounds/math/en_num_25.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio25()" class="mybttn"><span class="alpha">25</span> <span class="ms-5 words">TWENTY FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="29">
+                        <source src="sounds/math/en_num_29.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio29()" class="mybttn"><span class="alpha">29</span> <span class="ms-5 words">TWENTY NINE</span></button><br>
+                </li>
+                <li>
+                    <audio id="33">
+                        <source src="sounds/math/en_num_33.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio33()" class="mybttn"><span class="alpha">33</span> <span class="ms-5 words">THIRTY THREE</span></button><br>
+                </li>
+                <li>
+                    <audio id="37">
+                        <source src="sounds/math/en_num_37.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio37()"class="mybttn" ><span class="alpha">37</span> <span class="ms-5 words">THIRTY SEVEN</span></button><br>
+                </li>
+
+                <li>
+                    <audio id="41">
+                        <source src="sounds/math/en_num_41.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio41()" class="mybttn"><span class="alpha">41</span> <span class="ms-5 words">FORTY ONE</span></button><br>
+                </li>
+                <li>
+                    <audio id="45">
+                        <source src="sounds/math/en_num_45.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio45()" class="mybttn"><span class="alpha">45</span> <span class="ms-5 words">FORTY FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="49">
+                        <source src="sounds/math/en_num_49.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio49()" class="mybttn"><span class="alpha">49</span> <span class="ms-5 words">FORTY NINE</span></button><br>
+                </li>
+                <li>
+                    <audio id="53">
+                        <source src="sounds/math/en_num_53.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio53()" class="mybttn"><span class="alpha">53</span> <span class="ms-5 words">FIFTY THREE</span></button><br>
+                </li>
+                
+                <li>
+                    <audio id="57">
+                        <source src="sounds/math/en_num_57.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio57()" class="mybttn"><span class="alpha">57</span> <span class="ms-5 words">FIFTY SEVEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="61">
+                        <source src="sounds/math/en_num_61.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio61()" class="mybttn"><span class="alpha">61</span> <span class="ms-5 words">SIXTY ONE</span></button><br>
+                </li>
+                <li>
+                    <audio id="65">
+                        <source src="sounds/math/en_num_65.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio65()" class="mybttn"><span class="alpha">65</span> <span class="ms-5 words">SIXTY FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="69">
+                        <source src="sounds/math/en_num_69.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio69()" class="mybttn"><span class="alpha">69</span> <span class="ms-5 words">SIXTY NINE</span></button><br>
+                </li>
+                <li>
+                    <audio id="73">
+                        <source src="sounds/math/en_num_73.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio73()" class="mybttn"><span class="alpha">73</span> <span class="ms-5 words">SEVENTY THREE</span></button><br>
+                </li>
+                <li>
+                    <audio id="77">
+                        <source src="sounds/math/en_num_77.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio77()" class="mybttn"><span class="alpha">77</span> <span class="ms-5 words">SEVENTY SEVEN</span></button><br>
+                </li>
+
+                <li>
+                    <audio id="81">
+                        <source src="sounds/math/en_num_81.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio81()" class="mybttn"><span class="alpha">81</span> <span class="ms-5 words">EIGHTY ONE</span></button><br>
+                </li>
+                <li>
+                    <audio id="85">
+                        <source src="sounds/math/en_num_85.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio85()" class="mybttn"><span class="alpha">85</span> <span class="ms-5 words">EIGHTY FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="89">
+                        <source src="sounds/math/en_num_89.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio89()" class="mybttn"><span class="alpha">89</span> <span class="ms-5 words">EIGHTY NINE</span></button><br>
+                </li>
+                <li>
+                    <audio id="93">
+                        <source src="sounds/math/en_num_93.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio93()" class="mybttn"><span class="alpha">93</span> <span class="ms-5 words">NINETY THREE</span></button><br>
+                </li>
+                <li>
+                    <audio id="97">
+                        <source src="sounds/math/en_num_97.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio97()" class="mybttn"><span class="alpha">97</span> <span class="ms-5 words">NINETY SEVEN</span></button><br>
+                </li>
+            </ol>
+        </div>
+        <div class="col-3">
+            <ol class="list-unstyled">
+
+                <li>
+                    <audio id="2">
+                        <source src="sounds/math/en_num_02.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                 <button onclick="playAudio2()" class="mybttn"><span class="alpha">2</span> <span class="ms-5 words">TWO</span></button>
+                </li>
+                <br>
+                <li>
+                    <audio id="6">
+                        <source src="sounds/math/en_num_06.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio6()"class="mybttn" ><span class="alpha">6</span> <span class="ms-5 words">SIX</span></button><br>
+                </li>
+                <li>
+                    <audio id="10">
+                        <source src="sounds/math/en_num_10.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio10()"class="mybttn" ><span class="alpha">10</span> <span class="ms-5 words">TEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="14">
+                        <source src="sounds/math/en_num_14.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio14()"class="mybttn"><span class="alpha">14</span> <span class="ms-5 words">FORTEEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="18">
+                        <source src="sounds/math/en_num_18.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio18()" class="mybttn"><span class="alpha">18</span> <span class="ms-5 words">EIGHTEEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="22">
+                        <source src="sounds/math/en_num_22.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio22()" class="mybttn"><span class="alpha">22</span> <span class="ms-5 words">TWENTY TWO</span></button><br>
+                </li>
+                <li>
+                    <audio id="26">
+                        <source src="sounds/math/en_num_26.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio26()" class="mybttn" ><span class="alpha">26</span> <span class="ms-5 words">TWENTY SIX</span></button><br>
+                </li>
+                <li>
+                    <audio id="30">
+                        <source src="sounds/math/en_num_30.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio30()" class="mybttn"><span class="alpha">30</span> <span class="ms-5 words">THIRTY</span></button><br>
+                </li>
+                <li>
+                    <audio id="34">
+                        <source src="sounds/math/en_num_34.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio34()" class="mybttn"><span class="alpha">34</span> <span class="ms-5 words">THIRTY FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="38">
+                        <source src="sounds/math/en_num_38.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio38()" class="mybttn"><span class="alpha">38</span> <span class="ms-5 words">THIRTY EIGHT</span></button><br>
+                </li>
+
+                <li>
+                    <audio id="42">
+                        <source src="sounds/math/en_num_42.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio42()" class="mybttn"><span class="alpha">42</span> <span class="ms-5 words">FORTY TWO</span></button><br>
+                </li>
+                <li>
+                    <audio id="46">
+                        <source src="sounds/math/en_num_46.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio46()" class="mybttn"><span class="alpha">46</span> <span class="ms-5 words">FORTY SIX</span></button><br>
+                </li>
+                <li>
+                    <audio id="50">
+                        <source src="sounds/math/en_num_50.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio50()" class="mybttn"><span class="alpha">50</span> <span class="ms-5 words">FIFTY</span></button><br>
+                </li>
+                <li>
+                    <audio id="54">
+                        <source src="sounds/math/en_num_54.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio54()" class="mybttn"><span class="alpha">54</span> <span class="ms-5 words">FIFTY FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="58">
+                        <source src="sounds/math/en_num_58.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio58()" class="mybttn"><span class="alpha">58</span> <span class="ms-5 words">FIFTY EIGHT</span></button><br>
+                </li>
+                <li>
+                    <audio id="62">
+                        <source src="sounds/math/en_num_62.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio62()" class="mybttn"><span class="alpha">62</span> <span class="ms-5 words">SIXTY TWO</span></button><br>
+                </li>
+                <li>
+                    <audio id="66">
+                        <source src="sounds/math/en_num_66.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio66()" class="mybttn"><span class="alpha">66</span> <span class="ms-5 words">SIXTY SIX</span></button><br>
+                </li>
+                <li>
+                    <audio id="70">
+                        <source src="sounds/math/en_num_70.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio70()" class="mybttn"><span class="alpha">70</span> <span class="ms-5 words">SEVENTY</span></button><br>
+                </li>
+                <li>
+                    <audio id="74">
+                        <source src="sounds/math/en_num_74.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio74()" class="mybttn"><span class="alpha">74</span> <span class="ms-5 words">SEVENTY FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="78">
+                        <source src="sounds/math/en_num_78.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                  <button onclick="playAudio78()" class="mybttn"><span class="alpha">78</span> <span class="ms-5 words">SEVENTY EIGHT</span></button><br>
+                </li>
+
+                <li>
+                    <audio id="82">
+                        <source src="sounds/math/en_num_82.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio82()" class="mybttn"><span class="alpha">82</span> <span class="ms-5 words">EIGHTY TWO</span></button><br>
+                </li>
+                <li>
+                    <audio id="86">
+                        <source src="sounds/math/en_num_86.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio86()" class="mybttn"><span class="alpha">86</span> <span class="ms-5 words">EIGHTY SIX</span></button><br>
+                </li>
+                <li>
+                    <audio id="90">
+                        <source src="sounds/math/en_num_90.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio90()"class="mybttn" ><span class="alpha">90</span> <span class="ms-5 words">NINETY</span></button><br>
+                </li>
+                <li>
+                    <audio id="94">
+                        <source src="sounds/math/en_num_94.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio94()" class="mybttn"><span class="alpha">94</span> <span class="ms-5 words">NINETY FOUR</span></button><br>
+                </li>
+                <li>
+                    <audio id="98">
+                        <source src="sounds/math/en_num_98.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio98()" class="mybttn"><span class="alpha">98</span> <span class="ms-5 words">NINETY EIGHT</span></button><br>
+                </li>
+            </ol>
+        </div>
+        <div class="col-3">
+            <ol class="list-unstyled">
+
+                <li>
+                    <audio id="3">
+                        <source src="sounds/math/en_num_03.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio3()" class="mybttn"><span class="alpha">3</span> <span class="ms-5 words">THREE</span></button>
+                </li>
+                <br>
+                <li>
+                    <audio id="7">
+                        <source src="sounds/math/en_num_07.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio7()" class="mybttn"><span class="alpha">7</span> <span class="ms-5 words">SEVEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="11">
+                        <source src="sounds/math/en_num_11.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio11()"class="mybttn" ><span class="alpha">11</span> <span class="ms-5 words">ELEVEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="15">
+                        <source src="sounds/math/en_num_15.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio15()" class="mybttn"><span class="alpha">15</span> <span class="ms-5 words">FIFTEEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="19">
+                        <source src="sounds/math/en_num_19.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio19()"class="mybttn" ><span class="alpha">19</span> <span class="ms-5 words">NINETEEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="23">
+                        <source src="sounds/math/en_num_23.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio23()" class="mybttn"><span class="alpha">23</span> <span class="ms-5 words">TWENTY THREE</span></button><br>
+                </li>
+                <li>
+                    <audio id="27">
+                        <source src="sounds/math/en_num_27.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio27()" class="mybttn"><span class="alpha">27</span> <span class="ms-5 words">TWENTY SEVEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="31">
+                        <source src="sounds/math/en_num_31.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio31()" class="mybttn"><span class="alpha">31</span> <span class="ms-5 words">THIRTY ONE</span></button><br>
+                </li>
+                <li>
+                    <audio id="35">
+                        <source src="sounds/math/en_num_35.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio35()" class="mybttn"><span class="alpha">35</span> <span class="ms-5 words">THIRTY FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="39">
+                        <source src="sounds/math/en_num_39.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio39()" class="mybttn"><span class="alpha">39</span> <span class="ms-5 words">THIRTY NINE</span></button><br>
+                </li>
+
+                <li>
+                    <audio id="43">
+                        <source src="sounds/math/en_num_43.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio43()" class="mybttn"><span class="alpha">43</span> <span class="ms-5 words">FORTY THREE</span></button><br>
+                </li>
+                <li>
+                    <audio id="47">
+                        <source src="sounds/math/en_num_47.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio47()"class="mybttn" ><span class="alpha">47</span> <span class="ms-5 words">FORTY SEVEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="51">
+                        <source src="sounds/math/en_num_51.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                 <button onclick="playAudio51()" class="mybttn"><span class="alpha">51</span> <span class="ms-5 words">FIFTY ONE</span></button><br>
+                </li>
+                <li>
+                    <audio id="55">
+                        <source src="sounds/math/en_num_55.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio55()" class="mybttn"><span class="alpha">55</span> <span class="ms-5 words">FIFTY FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="59">
+                        <source src="sounds/math/en_num_59.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                  <button onclick="playAudio59()" class="mybttn"><span class="alpha">59</span> <span class="ms-5 words">FIFTY NINE</span></button><br>
+                </li>
+                <li>
+                    <audio id="63">
+                        <source src="sounds/math/en_num_63.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio63()" class="mybttn"><span class="alpha">63</span> <span class="ms-5 words">SIXTY THREE</span></button><br>
+                </li>
+                <li>
+                    <audio id="67">
+                        <source src="sounds/math/en_num_67.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio67()" class="mybttn"><span class="alpha">67</span> <span class="ms-5 words">SIXTY SEVEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="71">
+                        <source src="sounds/math/en_num_71.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio71()" class="mybttn"><span class="alpha">71</span> <span class="ms-5 words">SEVENTY ONE</span></button><br>
+                </li>
+                <li>
+                    <audio id="75">
+                        <source src="sounds/math/en_num_75.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio75()" class="mybttn"><span class="alpha">75</span> <span class="ms-5 words">SEVENTY FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="79">
+                        <source src="sounds/math/en_num_79.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio79()" class="mybttn"><span class="alpha">79</span> <span class="ms-5 words">SEVENTY NINE</span></button><br>
+                </li>
+
+                <li>
+                    <audio id="83">
+                        <source src="sounds/math/en_num_83.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio83()" class="mybttn"><span class="alpha">83</span> <span class="ms-5 words">EIGHTY THREE</span></button><br>
+                </li>
+                <li>
+                    <audio id="87">
+                        <source src="sounds/math/en_num_87.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio87()" class="mybttn"><span class="alpha">87</span> <span class="ms-5 words">EIGHTY SEVEN</span></button><br>
+                </li>
+                <li>
+                    <audio id="91">
+                        <source src="sounds/math/en_num_91.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio91()" class="mybttn"><span class="alpha">91</span> <span class="ms-5 words">NINETY ONE</span></button><br>
+                </li>
+                <li>
+                    <audio id="94">
+                        <source src="sounds/math/en_num_94.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                   <button onclick="playAudio94()" class="mybttn"><span class="alpha">95</span> <span class="ms-5 words">NINETY FIVE</span></button><br>
+                </li>
+                <li>
+                    <audio id="99">
+                        <source src="sounds/math/en_num_99.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio99()" class="mybttn"><span class="alpha">99</span> <span class="ms-5 words">NINETY NINE </span></button><br>
+                </li>
+            </ol>
+        </div>
+        <div class="col-12">
+            <ol class="list-unstyled">
+                <li>
+                    <audio id="100">
+                        <source src="sounds/math/en_num_100.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                      </audio>
+                    <button onclick="playAudio100()"class="mybttn"><span class="alpha">100</span> <span class="ms-5 words">HUNDRED</span></button><br>  
+                </li>
+            </ol>
+        </div>
+        
+        </div>
+    </div>
+</div>
+<!-- content end -->
+
+
+<!-- footer start -->
+
+<div class="container-fluid container2">
+    <div class="row">
+      <div class="col-6">
+        <div class="d-inline-flex">
+        <img src="images/logo.png" alt="" class="margin1 mt-5">
+        <h3 class="head1 fw-bold text-center"></h3>
+      </div>
+      <div class="w-50 margin mt-3">
+      <p class="f1">Help us to spread the knowledge around the world.. </p>
+      <form class="d-flex">
+      
+        <button class="btn ms- btn-sm mybtn" type="button">Sign up</button>
+        <button class="btn ms-2 btn-sm  mybtn" type="button">Login</button>
+      </form>
+  <div class="mt-4 ms-4">
+    <a href=""><i class="fab fa-facebook me-2" ></i></a>
+    <a href=""><i class="fas fa-envelope me-2" ></i></a>
+    <a href=""><i class="fab fa-instagram me-2" ></i></a>
+    <a href=""><i class="fas fa-phone-alt me-2" ></i></a>
+    <a href=""><i class="fab fa-tiktok me-2" ></i></a>
+    <a href=""><i class="fab fa-twitter me-2" ></i></a>
+    <a href="main.html"><i class="fas fa-home me-2" ></i></a>
+  </div>
+    </div>
+  </div>  
+  <div class="col-2 ">
+    <h5 class="fw-bold mt-5 mb-4 head">Subjects</h5>
+    <div class="ms-5">
+    <p><a class="f1" href="english.html">English</a></p>
+    <p><a class="f1" href="urdu.html">Urdu</a></p>
+    <p><a class="f1" href="math.html">Math</a></p>
+    <p><a class="f1" href="general-knowledge.html">General Knowledge</a></p>
+    <p><a class="f1" href="nursery-rhymes.html">Nursery Rhymes</a></p>
+  </div>
+  </div>
+  <div class="col-2 ">
+    <h5 class="fw-bold mb-4 mt-5 head">Support</h5>
+    <div class="ms-5">
+      <p><a class="f1" href="#">FAQ</a></p>
+    <p><a class="f1" href="#">About</a></p>
+    
+   
+  </div>
+  </div>
+  <div class="col-2 ">
+    <h5 class="fw-bold mb-4 mt-5 head">Contact Us</h5>
+    <div class="f1">
+      <p>block B johar town, Karachi</p>
+  </div>
+
+      <p><a class="f1" href="https://mail.google.com/mail/u/1/#inbox">kidzone@gmail.com</a></p>
+  </div>
+    </div>
+  </div>
+  <!-- footer end -->
+  <script>
+    var o = document.getElementById("0"); 
+    function playAudio0() { 
+      o.play(); 
+    } 
+    var o1 = document.getElementById("1"); 
+    function playAudio1() { 
+      o1.play(); 
+    } 
+    var o2 = document.getElementById("2"); 
+    function playAudio2() { 
+      o2.play(); 
+    } 
+    var o3 = document.getElementById("3"); 
+    function playAudio3() { 
+      o3.play(); 
+    } 
+    var o4 = document.getElementById("4"); 
+    function playAudio4() { 
+      o4.play(); 
+    } 
+    var o5 = document.getElementById("5"); 
+    function playAudio5() { 
+      o5.play(); 
+    } 
+    var o6 = document.getElementById("6"); 
+    function playAudio6() { 
+      o6.play(); 
+    } 
+    var o7 = document.getElementById("7"); 
+    function playAudio7() { 
+      o7.play(); 
+    } 
+    var o8 = document.getElementById("8"); 
+    function playAudio8() { 
+      o8.play(); 
+    } 
+    var o9 = document.getElementById("9"); 
+    function playAudio9() { 
+      o9.play(); 
+    } 
+    var o10 = document.getElementById("10"); 
+    function playAudio10() { 
+      o10.play(); 
+    } 
+    var o11 = document.getElementById("11"); 
+    function playAudio11() { 
+      o11.play(); 
+    } 
+    var o12 = document.getElementById("12"); 
+    function playAudio12() { 
+      o12.play(); 
+    } 
+    var o13 = document.getElementById("13"); 
+    function playAudio13() { 
+      o13.play(); 
+    } 
+    var o14 = document.getElementById("14"); 
+    function playAudio14() { 
+      o14.play(); 
+    } 
+    var o15 = document.getElementById("15"); 
+    function playAudio15() { 
+      o15.play(); 
+    } 
+    var o16 = document.getElementById("16"); 
+    function playAudio16() { 
+      o16.play(); 
+    } 
+    var o17 = document.getElementById("17"); 
+    function playAudio17() { 
+      o17.play(); 
+    } 
+    var o18 = document.getElementById("18"); 
+    function playAudio18() { 
+      o18.play(); 
+    } 
+    var o19 = document.getElementById("19"); 
+    function playAudio19() { 
+      o19.play(); 
+    } 
+    var o20 = document.getElementById("20"); 
+    function playAudio20() { 
+      o20.play(); 
+    } 
+    var o21 = document.getElementById("21"); 
+    function playAudio21() { 
+      o21.play(); 
+    } 
+    var o22 = document.getElementById("22"); 
+    function playAudio22() { 
+      o22.play(); 
+    } 
+    var o23 = document.getElementById("23"); 
+    function playAudio23() { 
+      o23.play(); 
+    } 
+    var o24 = document.getElementById("24"); 
+    function playAudio24() { 
+      o24.play(); 
+    } 
+    var o25 = document.getElementById("25"); 
+    function playAudio25() { 
+      o25.play(); 
+    } 
+    var o26 = document.getElementById("26"); 
+    function playAudio26() { 
+      o26.play(); 
+    } 
+    var o27 = document.getElementById("27"); 
+    function playAudio27() { 
+      o27.play(); 
+    } 
+    var o28 = document.getElementById("28"); 
+    function playAudio28() { 
+      o28.play(); 
+    } 
+    var o29 = document.getElementById("29"); 
+    function playAudio29() { 
+      o29.play(); 
+    } 
+    var o30 = document.getElementById("30"); 
+    function playAudio30() { 
+      o30.play(); 
+    } 
+    var o31 = document.getElementById("31"); 
+    function playAudio31() { 
+      o31.play(); 
+    } 
+    var o32 = document.getElementById("32"); 
+    function playAudio32() { 
+      o32.play(); 
+    } 
+    var o33 = document.getElementById("33"); 
+    function playAudio33() { 
+      o33.play(); 
+    } 
+    var o34 = document.getElementById("34"); 
+    function playAudio34() { 
+      o34.play(); 
+    } 
+    var o35 = document.getElementById("35"); 
+    function playAudio35() { 
+      o35.play(); 
+    } 
+    var o36 = document.getElementById("36"); 
+    function playAudio36() { 
+      o36.play(); 
+    } 
+    var o37 = document.getElementById("37"); 
+    function playAudio9() { 
+      o9.play(); 
+    } 
+    var o37 = document.getElementById("37"); 
+    function playAudio37() { 
+      o37.play(); 
+    } 
+    var o38 = document.getElementById("38"); 
+    function playAudio38() { 
+      o38.play(); 
+    } 
+    var o39 = document.getElementById("39"); 
+    function playAudio39() { 
+      o39.play(); 
+    } 
+    var o40 = document.getElementById("40"); 
+    function playAudio40() { 
+      o40.play(); 
+    } 
+    var o41 = document.getElementById("41"); 
+    function playAudio41() { 
+      o41.play(); 
+    } 
+    var o42 = document.getElementById("42"); 
+    function playAudio42() { 
+      o42.play(); 
+    } 
+    var o43 = document.getElementById("43"); 
+    function playAudio43() { 
+      o43.play(); 
+    } 
+    var o44 = document.getElementById("44"); 
+    function playAudio44() { 
+      o44.play(); 
+    } 
+    var o45 = document.getElementById("45"); 
+    function playAudio45() { 
+      o45.play(); 
+    } 
+    var o46 = document.getElementById("46"); 
+    function playAudio46() { 
+      o46.play(); 
+    } 
+    var o47 = document.getElementById("47"); 
+    function playAudio47() { 
+      o47.play(); 
+    } 
+    var o48 = document.getElementById("48"); 
+    function playAudio48() { 
+      o48.play(); 
+    } 
+    var o49 = document.getElementById("49"); 
+    function playAudio49() { 
+      o49.play(); 
+    } 
+    var o50 = document.getElementById("50"); 
+    function playAudio50() { 
+      o50.play(); 
+    } 
+    var o51 = document.getElementById("51"); 
+    function playAudio51() { 
+      o51.play(); 
+    } 
+    var o52 = document.getElementById("52"); 
+    function playAudio52() { 
+      o52.play(); 
+    } 
+    var o53 = document.getElementById("53"); 
+    function playAudio53() { 
+      o53.play(); 
+    } 
+    var o54 = document.getElementById("54"); 
+    function playAudio54() { 
+      o54.play(); 
+    } 
+    var o55 = document.getElementById("55"); 
+    function playAudio55() { 
+      o55.play(); 
+    } 
+    var o56 = document.getElementById("56"); 
+    function playAudio56() { 
+      o56.play(); 
+    } 
+    var o57 = document.getElementById("57"); 
+    function playAudio57() { 
+      o57.play(); 
+    } 
+    var o58 = document.getElementById("58"); 
+    function playAudio58() { 
+      o58.play(); 
+    } 
+    var o59 = document.getElementById("59"); 
+    function playAudio59() { 
+      o59.play(); 
+    } 
+    var o60 = document.getElementById("60"); 
+    function playAudio60() { 
+      o60.play(); 
+    } 
+    var o61 = document.getElementById("61"); 
+    function playAudio61() { 
+      o61.play(); 
+    } 
+    var o62 = document.getElementById("62"); 
+    function playAudio62() { 
+      o62.play(); 
+    } 
+    var o63 = document.getElementById("63"); 
+    function playAudio63() { 
+      o63.play(); 
+    } 
+    var o64 = document.getElementById("64"); 
+    function playAudio64() { 
+      o64.play(); 
+    } 
+    var o65 = document.getElementById("65"); 
+    function playAudio65() { 
+      o65.play(); 
+    } 
+    var o66 = document.getElementById("66"); 
+    function playAudio66() { 
+      o66.play(); 
+    } 
+    var o67 = document.getElementById("67"); 
+    function playAudio67() { 
+      o67.play(); 
+    } 
+    var o68 = document.getElementById("68"); 
+    function playAudio68() { 
+      o68.play(); 
+    } 
+    var o69 = document.getElementById("69"); 
+    function playAudio69() { 
+      o69.play(); 
+    } 
+    var o70 = document.getElementById("70"); 
+    function playAudio70() { 
+      o70.play(); 
+    } 
+    var o71 = document.getElementById("71"); 
+    function playAudio71() { 
+      o71.play(); 
+    } 
+    var o72 = document.getElementById("72"); 
+    function playAudio72() { 
+      o72.play(); 
+    } 
+    var o73 = document.getElementById("73"); 
+    function playAudio73() { 
+      o73.play(); 
+    } 
+    var o74 = document.getElementById("74"); 
+    function playAudio74() { 
+      o74.play(); 
+    } 
+    var o74 = document.getElementById("74"); 
+    function playAudio74() { 
+      o74.play(); 
+    } 
+    var o75 = document.getElementById("75"); 
+    function playAudio75() { 
+      o75.play(); 
+    } 
+    var o76 = document.getElementById("76"); 
+    function playAudio76() { 
+      o76.play(); 
+    } 
+    var o77 = document.getElementById("77"); 
+    function playAudio77() { 
+      o77.play(); 
+    } 
+    var o78 = document.getElementById("78"); 
+    function playAudio78() { 
+      o78.play(); 
+    } 
+    var o79 = document.getElementById("79"); 
+    function playAudio79() { 
+      o79.play(); 
+    } 
+    var o80 = document.getElementById("80"); 
+    function playAudio80() { 
+      o80.play(); 
+    } 
+    var o81 = document.getElementById("81"); 
+    function playAudio81() { 
+      o81.play(); 
+    } 
+    var o82 = document.getElementById("82"); 
+    function playAudio82() { 
+      o82.play(); 
+    } 
+    var o83 = document.getElementById("83"); 
+    function playAudio83() { 
+      o83.play(); 
+    } 
+    var o84 = document.getElementById("84"); 
+    function playAudio84() { 
+      o84.play(); 
+    } 
+    var o85 = document.getElementById("85"); 
+    function playAudio85() { 
+      o85.play(); 
+    } 
+    var o86 = document.getElementById("86"); 
+    function playAudio86() { 
+      o86.play(); 
+    } 
+    var o87 = document.getElementById("87"); 
+    function playAudio87() { 
+      o87.play(); 
+    } 
+    var o88 = document.getElementById("88"); 
+    function playAudio88() { 
+      o88.play(); 
+    } 
+    var o89 = document.getElementById("89"); 
+    function playAudio89() { 
+      o89.play(); 
+    } 
+    var o90 = document.getElementById("90"); 
+    function playAudio90() { 
+      o90.play(); 
+    } 
+    var o91 = document.getElementById("91"); 
+    function playAudio91() { 
+      o91.play(); 
+    } 
+    var o92 = document.getElementById("92"); 
+    function playAudio92() { 
+      o92.play(); 
+    } 
+    var o93 = document.getElementById("93"); 
+    function playAudio93() { 
+      o93.play(); 
+    } 
+    var o94 = document.getElementById("94"); 
+    function playAudio94() { 
+      o94.play(); 
+    } 
+    var o95 = document.getElementById("95"); 
+    function playAudio95() { 
+      o95.play(); 
+    } 
+    var o96 = document.getElementById("96"); 
+    function playAudio96() { 
+      o96.play(); 
+    } 
+    var o97 = document.getElementById("97"); 
+    function playAudio97() { 
+      o97.play(); 
+    } 
+    var o98 = document.getElementById("98"); 
+    function playAudio98() { 
+      o98.play(); 
+    } 
+    var o99 = document.getElementById("99"); 
+    function playAudio99() { 
+      o99.play(); 
+    } 
+    var o100 = document.getElementById("100"); 
+    function playAudio100() { 
+      o100.play(); 
+    } 
+        </script>
+  
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>

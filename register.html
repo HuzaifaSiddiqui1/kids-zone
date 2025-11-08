@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registeer</title>
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/dist/boxicons.js" integrity="sha512-Dm5UxqUSgNd93XG7eseoOrScyM1BVs65GrwmavP0D0DujOA8mjiBfyj71wmI2VQZKnnZQsSWWsxDKNiQIqk8sQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="index.js">
+    <!-- font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <form action="" name="Formfill">
+                <h2>Register</h2>
+                
+                <div class="input-box">
+                    <i class='bx bxs-user'></i>
+                    <input type="text" name="Username"  id="uname" placeholder="Username">
+                </div>
+                <div class="input-box">
+                    <i class='bx bxs-envelope'></i>
+                    <input type="email" name="Email"  id="uemail" placeholder="Email">
+                </div>
+                <div class="input-box">
+                    <i class='bx bxs-lock-alt'></i>
+                    <input type="password" name="Password" id="upass"    placeholder="Password">
+                </div>
+                <div class="input-box">
+                    <i class='bx bxs-lock-alt'></i>
+                    <input type="password" name="CPassword" id="upassword"    placeholder="Confirm Password">
+                </div> 
+                <div class="button">
+                    <input type="submit" class="btn" value="Register" onclick="register(event)">
+                </div> 
+                <div class="group">
+                    <!-- <span><a href="#">Forget-Password</a></span> -->
+                    <span><a href="loginN.html">Login</a></span>
+                </div>
+            </form>
+        </div>
+        
+    </div>
+     <!-- register work start -->
+     <script>
+        function register(event){
+            event.preventDefault();
+
+            var name=document.getElementById("uname").value;
+            var email=document.getElementById("uemail").value;
+            var pass=document.getElementById("upass").value;
+            var passw=document.getElementById("upassword").value;
+
+
+
+             if(name == null || name == "", email == null || email == "", pass == null || pass == "", passw == null || passw == ""){
+             alert("Input field empty!!")
+             }
+            //dom
+
+
+            //to store values in local storage
+            else{
+            localStorage.setItem("myname",name);
+            localStorage.setItem("myemail",email);
+            localStorage.setItem("mypassword",pass);
+            localStorage.setItem("mypassword",passw);
+
+            alert("register successfully");
+
+            window.location.href="loginN.html";
+            }
+        }
+    </script>
+    <!-- register work end -->
+   
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>

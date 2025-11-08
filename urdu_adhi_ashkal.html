@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title> حروف تہجی کی آدھی اشکال</title>
+<!-- favicon -->
+<link rel="icon" href="images/favicon.png">
+<!-- css -->
+<link rel="stylesheet" href="urdu_adhi_ashkal.css">
+<!-- font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lemon&display=swap" rel="stylesheet">
+<title>Title</title>
+</head>
+<body>
+    <!-- nav bar start-->
+    <nav class="navbar navbar-expand-lg nav">
+      <div class="container-fluid">
+       <img src="images/logo.png" alt="" >
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active ms-lg-5 navtext" aria-current="page" href="main.html"><i class="fas fa-home me-2"></i>Home</a>
+            </li>
+  
+            <li class="nav-item">
+              <a class="nav-link active ms-lg-5 navtext" href="#"> <i class="fas fa-eject me-2"></i>About</a>
+            </li>
+  
+            <li class="nav-item">
+              <a class="nav-link active ms-lg-5 navtext" href="#"> <i class="fas fa-pen me-2"></i>Quiz</a>
+            </li>
+          
+            <li class="dropdown">
+              <a href="#" class="dropbtn navtext ms-lg-4"><i class="fas fa-book me-2"></i>Subjects</a>
+              <div class="dropdown-content">
+                <a href="english.html"  >English</a>
+                <a href="urdu.html"  >Urdu</a>
+                <a href="math.html"  >Maths</a>
+                <a href="nursery-rhymes.html"  >Nursey rhymes</a>
+                <a href="general_knowledge.html" >General Knowledge</a>
+              </div>
+            </li>
+          </ul>
+          <a href="register.html"><button class="btn ms-lg-5 btn-sm mybtn" type="button">Sign up</button></a>
+          <a href="loginN.html"><button class="btn ms-lg-2 btn-sm  mybtn" type="button">Login</button></a>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- nav bar end-->
+<!-- content -->
+<div class="body">
+ <div class="container">
+    <h2 class="text-center mb-5 ms-5 textcolor">CLICK THE LETTERS BELOW TO HEAR THE SOUND</h2>
+    <div class="row">
+      <div class="col-12 text-center">
+        <audio id="jeem">
+          <source src="sounds/urdu/09 jeem.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio()" type="button" class="ms-5 round">ﺟ</button>
+
+        <audio id="se">
+          <source src="sounds/urdu/08 se.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio1()" type="button" class="ms-5 round">ﺛ</button>
+
+        <audio id="Te">
+          <source src="sounds/urdu/07 Te.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio2()" type="button" class="ms-5 round">ﭨ </button>
+
+        <audio id="te">
+          <source src="sounds/urdu/06 te.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio3()" type="button" class="ms-5 round">&#65175</button>
+
+        <audio id="pe">
+          <source src="sounds/urdu/05 pe.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio4()" type="button" class="ms-5 round">&#64344</button>
+
+        
+
+        <audio id="be">
+          <source src="sounds/urdu/04 be.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio5()" type="button" class="ms-5 round">&#65170</button>
+
+      
+
+        <audio id="alif">
+          <source src="sounds/urdu/03 alif.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio6()" type="button" class="ms-5 round"> ا</button>
+
+      
+
+      </div>
+      <div class="col-12 mt-5 text-center">
+        
+
+        <audio id="re">
+          <source src="sounds/urdu/16 re.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio7()" type="button" class="ms-5 round"> ر </button>
+
+        <audio id="zal">
+          <source src="sounds/urdu/15 zaal.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio8()" type="button" class="ms-5 round">ذ</button>
+
+        <audio id="Dal">
+          <source src="sounds/urdu/14 Daal.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio9()" type="button" class="ms-5 round">ڈ</button>
+
+        <audio id="dal">
+          <source src="sounds/urdu/13 daal.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio10()" type="button" class="ms-5 round">د</button>
+        
+        <audio id="khe">
+          <source src="sounds/urdu/12 khe.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio11()" type="button" class="ms-5 round">ﺧ</button>
+
+        <audio id="he">
+          <source src="sounds/urdu/11 baree he.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio12()" type="button" class="ms-5 round">ﺣ</button>
+
+        <audio id="che">
+          <source src="sounds/urdu/10 che.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio13()" type="button" class="ms-5 round">&#64380</button>
+
+        
+
+      </div>
+      <div class="col-12 mt-5 text-center">
+        <audio id="zuad">
+          <source src="sounds/urdu/23 zaad.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio14()" type="button" class="ms-5 round">&#65215</button>
+
+        <audio id="suad">
+          <source src="sounds/urdu/22 svaad.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio15()" type="button" class="ms-5 round">&#65212</button>
+
+
+        <audio id="sheen">
+          <source src="sounds/urdu/21 sheen.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio16()" type="button" class="ms-5 round">ﺷ</button>
+
+        <audio id="seen">
+          <source src="sounds/urdu/20 seen.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio17()" type="button" class="ms-5 round">ﺳ</button>
+
+        <audio id="zhe">
+          <source src="sounds/urdu/19 zhe.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio18()" type="button" class="ms-5 round">ژ</button>
+
+        <audio id="ze">
+          <source src="sounds/urdu/18 ze.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio19()" type="button" class="ms-5 round">ز
+        </button>
+
+        <audio id="Re">
+          <source src="sounds/urdu/17 Re.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio20()" type="button" class="ms-5 round">ڑ
+        </button>
+
+      </div>
+      <div class="col-12 mt-5 text-center">
+        <audio id="kaf">
+          <source src="sounds/urdu/30 kaaf.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio21()" type="button" class="ms-5 round">&#65243</button>
+
+        <audio id="qaaf">
+          <source src="sounds/urdu/29 qaaf.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio22()" type="button" class="ms-5 round">&#65239</button>
+
+        <audio id="fe">
+          <source src="sounds/urdu/28 fe.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio23()" type="button" class="ms-5 round">ﻓ</button>
+
+        <audio id="gain">
+          <source src="sounds/urdu/27 gain.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio24()" type="button" class="ms-5 round">&#65231</button>
+
+        <audio id="ain">
+          <source src="sounds/urdu/26 ain.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio25()" type="button" class="ms-5 round">ﻌ</button>
+
+        <audio id="zoy">
+          <source src="sounds/urdu/25 zoy.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio26()" type="button" class="ms-5 round">ظ</button>
+
+        <audio id="toy">
+          <source src="sounds/urdu/24 toy.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio27()" type="button" class="ms-5 round"> ﻃ</button>
+
+      </div>
+
+      <div class="col-12 mt-5 text-center">
+        <audio id="ye">
+          <source src="sounds/urdu/37 ye.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio28()" type="button" class="ms-5 round">ﻴ</button>
+
+        <audio id="hee">
+          <source src="sounds/urdu/36 chotee he.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio29()" type="button" class="ms-5 round">ﮨ</button>
+
+        <audio id="wao">
+          <source src="sounds/urdu/35 vaao.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio30()" type="button" class="ms-5 round">و</button>
+
+        <audio id="noon">
+          <source src="sounds/urdu/34 noon.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio31()" type="button" class="ms-5 round">ﻨ</button>
+
+        <audio id="mem">
+          <source src="sounds/urdu/33 meem.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio32()" type="button" class="ms-5 round">ﻤ</button>
+
+        <audio id="lam">
+          <source src="sounds/urdu/32 laam.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio33()" type="button" class="ms-5 round">&#65247</button>
+
+        <audio id="gaf">
+          <source src="sounds/urdu/31 gaaf.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio34()" type="button" class="ms-5 round"> &#64404</button>
+
+      </div>
+         <div class="col-12 mt-5 text-center">
+        <audio id="bYe">
+          <source src="sounds/urdu/38 baree ye.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <button onclick="playAudio35()" type="button" class="ms-5 round">ﮯ</button>
+      </div>
+
+    </div>
+  </div>
+  <br><br><br>
+  </div>
+  <!-- footer start -->
+
+<div class="container-fluid container2">
+  <div class="row">
+    <div class="col-6">
+      <div class="d-inline-flex">
+      <img src="images/logo.png" alt="" class="margin1 mt-5">
+      <h3 class="head1 fw-bold text-center"></h3>
+    </div>
+    <div class="w-50 margin mt-3">
+    <p class="f1">Help us to spread the knowledge around the world.. </p>
+    <form class="d-flex">
+    
+      <a href="register.html"><button class="btn ms-lg-5 btn-sm mybtn" type="button">Sign up</button></a>
+      <a href="loginN.html"><button class="btn ms-lg-2 btn-sm  mybtn" type="button">Login</button></a>
+    </form>
+<div class="mt-4 ms-4">
+  <a href=""><i class="fab fa-facebook me-2" style="color: #0544af;"></i></a>
+  <a href=""><i class="fas fa-envelope me-2" style="color: #0544af;"></i></a>
+  <a href=""><i class="fab fa-instagram me-2" style="color: #0544af;"></i></a>
+  <a href=""><i class="fas fa-phone-alt me-2" style="color: #0544af;"></i></a>
+  <a href=""><i class="fab fa-tiktok me-2" style="color: #0544af;"></i></a>
+  <a href=""><i class="fab fa-twitter me-2" style="color: #0544af;"></i></a>
+  <a href="main.html"><i class="fas fa-home me-2" style="color: #0544af;"></i></a>
+</div>
+  </div>
+</div>  
+<div class="col-2 ">
+  <h5 class="fw-bold mt-5 mb-4 head">Subjects</h5>
+  <div class="ms-5">
+  <p><a class="f1" href="english.html">English</a></p>
+  <p><a class="f1" href="urdu.html">Urdu</a></p>
+  <p><a class="f1" href="math.html">Math</a></p>
+  <p><a class="f1" href="general-knowledge.html">General Knowledge</a></p>
+  <p><a class="f1" href="nursery-rhymes.html">Nursery Rhymes</a></p>
+</div>
+</div>
+<div class="col-2 ">
+  <h5 class="fw-bold mb-4 mt-5 head">Support</h5>
+  <div class="ms-5">
+    <p><a class="f1" href="#">FAQ</a></p>
+  <p><a class="f1" href="#">About</a></p>
+  
+ 
+</div>
+</div>
+<div class="col-2 ">
+  <h5 class="fw-bold mb-4 mt-5 head">Contact Us</h5>
+  <div class="f1">
+    <p>block B johar town, Karachi</p>
+</div>
+
+    <p><a class="f1" href="https://mail.google.com/mail/u/1/#inbox">kidzone@gmail.com</a></p>
+</div>
+  </div>
+</div>
+<!-- footer end -->
+  <script>
+  var j = document.getElementById("jeem"); 
+  function playAudio() { 
+    j.play(); 
+  } 
+  var se = document.getElementById("se"); 
+  function playAudio1() { 
+    se.play(); 
+  } 
+  
+  var T = document.getElementById("Te"); 
+  function playAudio2() { 
+    T.play(); 
+  } 
+  var te = document.getElementById("te"); 
+  function playAudio3() { 
+    te.play(); 
+  } 
+  var pe = document.getElementById("pe"); 
+  function playAudio4() { 
+    pe.play(); 
+  } 
+  var b = document.getElementById("be"); 
+  function playAudio5() { 
+    b.play(); 
+  } 
+  var a = document.getElementById("alif"); 
+  function playAudio6() { 
+    a.play(); 
+  } 
+  var re = document.getElementById("re"); 
+  function playAudio7() { 
+    re.play(); 
+  } 
+  var za = document.getElementById("zal"); 
+  function playAudio8() { 
+    za.play(); 
+  } 
+  var D = document.getElementById("Dal"); 
+  function playAudio9() { 
+    D.play(); 
+  } 
+  var da = document.getElementById("dal"); 
+  function playAudio10() { 
+    da.play(); 
+  } 
+  var kh = document.getElementById("khe"); 
+  function playAudio11() { 
+    kh.play(); 
+  } 
+  var h = document.getElementById("he"); 
+  function playAudio12() { 
+    h.play(); 
+  } 
+  var ch = document.getElementById("che"); 
+  function playAudio13() { 
+    ch.play(); 
+  } 
+  var zu = document.getElementById("zuad"); 
+  function playAudio14() { 
+    zu.play(); 
+  } 
+  var su = document.getElementById("suad"); 
+  function playAudio15() { 
+    su.play(); 
+  } 
+  var sh = document.getElementById("sheen"); 
+  function playAudio16() { 
+    sh.play(); 
+  } 
+  var see = document.getElementById("seen"); 
+  function playAudio17() { 
+    see.play(); 
+  } 
+  var zh = document.getElementById("zhe"); 
+  function playAudio18() { 
+    zh.play(); 
+  } 
+  var ze = document.getElementById("ze"); 
+  function playAudio19() { 
+    ze.play(); 
+  } 
+  var Re = document.getElementById("Re"); 
+  function playAudio20() { 
+    Re.play(); 
+  } 
+  var ka = document.getElementById("kaf"); 
+  function playAudio21() { 
+    ka.play(); 
+  } 
+  var q = document.getElementById("qaaf"); 
+  function playAudio22() { 
+    q.play(); 
+  } 
+  var f = document.getElementById("fe"); 
+  function playAudio23() { 
+    f.play(); 
+  } 
+  var ga = document.getElementById("gain"); 
+  function playAudio24() { 
+    ga.play(); 
+  } 
+  var ai = document.getElementById("ain"); 
+  function playAudio25() { 
+    ai.play(); 
+  } 
+  var zo = document.getElementById("zoy"); 
+  function playAudio26() { 
+    zo.play(); 
+  } 
+ 
+  var to = document.getElementById("toy"); 
+  function playAudio27() { 
+    to.play(); 
+  } 
+  var ye = document.getElementById("ye"); 
+  function playAudio28() { 
+    ye.play(); 
+  } 
+  var he = document.getElementById("hee"); 
+  function playAudio29() { 
+    he.play(); 
+  } 
+  var w = document.getElementById("wao"); 
+  function playAudio30() { 
+    w.play(); 
+  } 
+  var n = document.getElementById("noon"); 
+  function playAudio31() { 
+    n.play(); 
+  } 
+  var m = document.getElementById("mem"); 
+  function playAudio32() { 
+    m.play(); 
+  } 
+  var l = document.getElementById("lam"); 
+  function playAudio33() { 
+    l.play(); 
+  } 
+  var g = document.getElementById("gaf"); 
+  function playAudio34() { 
+    g.play(); 
+  } 
+  var bye = document.getElementById("bYe"); 
+  function playAudio35() { 
+    bye.play(); 
+  } 
+  
+  </script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>
